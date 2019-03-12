@@ -17,7 +17,7 @@
 - [Get consumption profile of all buildings](https://github.com/EntropyEcosystem/Entropy/wiki/Get-consumption-profile-of-all-buildings)
 - [Get latest measurement from main streams of an area building](https://github.com/EntropyEcosystem/Entropy/wiki/Get-latest-measurement-from-main-streams-of-an-area-building)
 ### Subscription to PUB/SUB
-- [Connection to ENTROPY Broker to get recommendations](https://github.com/ubitech/entropy/wiki/Connection-to-ENTROPY-broker-to-get-Recommendations)
+- [Connection to ENTROPY Broker to get recommendations](https://github.com/EntropyEcosystem/Entropy/wiki/Connection-to-ENTROPY-Broker-to-get-recommendations)
 - [Connection to ENTROPY Broker to get recommendations feedback](https://github.com/ubitech/entropy/wiki/Connection-to-ENTROPY-broker-to-get-Recommendations-feedback)
 
 
