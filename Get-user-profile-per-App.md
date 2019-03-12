@@ -22,10 +22,6 @@
 **app_name**: Is the unique name of the personalized app or game.  
 **get_custom_attributes**: By default is false. If is set to true the response contains also the custom_attributes JSON.
 
-
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/AppProfileRestController.java
-
 **Response**: 
 ```
 {
