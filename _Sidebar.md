@@ -7,7 +7,7 @@
 - [Initialize and Update User Profile per App](https://github.com/EntropyEcosystem/Entropy/wiki/Initialize-and-Update-User-Profile-per-App)
 - [Get Top users per App](https://github.com/EntropyEcosystem/Entropy/wiki/Get-Top-users-per-App)
 - [Get user profile per App](https://github.com/EntropyEcosystem/Entropy/wiki/Get-user-profile-per-App)
-- [Get User Responsiveness To Generated Recommendation for Active Campaign](https://github.com/ubitech/entropy/wiki/Get-User-Responsiveness-To-Generated-Recommendation-for-Active-Campaign)
+- [Get User Responsiveness To Generated Recommendation for Active Campaign](https://github.com/EntropyEcosystem/Entropy/wiki/Get-User-Responsiveness-To-Generated-Recommendation-for-Active-Campaign)
 - [Return Feedback from Recommendation](https://github.com/ubitech/entropy/wiki/Method-11----Return-Positive-or-Negative-Feedback-after-receiving-a-Recommendation)
 - [Send a new Action](https://github.com/ubitech/entropy/wiki/Method-14---Send-A-new-Action)
 - [Get Registered Areas](https://github.com/ubitech/entropy/wiki/Method-7---Get-All-Building-Space-Areas)
