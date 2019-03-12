@@ -14,9 +14,6 @@
 
 **Authentication** : Refers to a Authentication-token that is send on behalf of the entropy platform and gives authenticated access to specific resources depending on the person role. 
 
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/RecommendationRestController.java
-
 **Response**: 
 
 ```
