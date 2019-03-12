@@ -44,9 +44,7 @@ The accepted attributes are the following:
 * co2
 * pressure
 * active_persons
-  
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/SensorRestController.java
+
 
 **Response**: 
 
