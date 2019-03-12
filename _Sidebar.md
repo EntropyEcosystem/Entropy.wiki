@@ -1,6 +1,6 @@
 ### Exposed API's
 - [Login](https://github.com/EntropyEcosystem/Entropy/wiki/Login)
-- [Get SensorDataStream values](https://github.com/ubitech/entropy/wiki/Method-8---Get-Observation-Values-from-a-Sensor)
+- [Get SensorDataStream values](https://github.com/EntropyEcosystem/Entropy/wiki/Get-SensorDataStream-values)
 - [Execute a query](https://github.com/ubitech/entropy/wiki/Method-4---Execute-a-Query)
 - [Retrieve Historic Recommendations](https://github.com/ubitech/entropy/wiki/Method-6:-Retrieve-Historic-Recommendations)
 - [Get end user actions](https://github.com/ubitech/entropy/wiki/Get-End-User-Actions)
