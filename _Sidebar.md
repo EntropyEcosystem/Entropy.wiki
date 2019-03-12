@@ -13,7 +13,7 @@
 - [Get Registered Areas](https://github.com/EntropyEcosystem/Entropy/wiki/Get-Registered-Areas)
 - [Get building sub-areas](https://github.com/EntropyEcosystem/Entropy/wiki/Get-building-sub-areas)
 - [Get SensorDataStreams per building for a list of  attributes](https://github.com/EntropyEcosystem/Entropy/wiki/Get-SensorDataStreams-per-building-for-a-list-of-attributes)
-- [Get consumption profile of a building](https://github.com/ubitech/entropy/wiki/Method-12---Get-consumption-profile-data-of-a-building)
+- [Get consumption profile of a building](https://github.com/EntropyEcosystem/Entropy/wiki/Get-consumption-profile-of-a-building)
 - [Get consumption profile of all buildings](https://github.com/ubitech/entropy/wiki/Method-13---Get-consumption-profile-data-of-all-the-registered-buildings)
 - [Get latest measurement from main streams of an area building](https://github.com/ubitech/entropy/wiki/Method-14-Get-latest-measurement-from-main-streams-of-an-area-building)
 ### Subscription to PUB/SUB
