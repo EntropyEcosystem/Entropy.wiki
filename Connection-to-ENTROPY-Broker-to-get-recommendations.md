@@ -1,6 +1,6 @@
-For real time consumption of recommendations, entropy-client should consume new recommendations from pub-sub framework. 
+For real time consumption of recommendations, entropy-client should consume new recommendations from pub-sub framework at topic "eu.entropy.personalized.recommendation" by connecting to default activemq port "tcp://YOUR_BROKER_IP:61616" using as context variable the end user username. 
   
-Below there is an complete example of a Java subscriber Client to ENTROPY Broker that can be also found here : https://github.com/ubitech/entropy/blob/master/app/src/test/java/eu/entropy/repository/broker/TestEntropyBrokerRecommendation.java
+Below there is an complete example of a Java subscriber Client to ENTROPY Broker : 
 ```
 package eu.entropy.repository.broker;
 
