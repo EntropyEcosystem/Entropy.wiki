@@ -15,7 +15,7 @@
 - [Get SensorDataStreams per building for a list of  attributes](https://github.com/EntropyEcosystem/Entropy/wiki/Get-SensorDataStreams-per-building-for-a-list-of-attributes)
 - [Get consumption profile of a building](https://github.com/EntropyEcosystem/Entropy/wiki/Get-consumption-profile-of-a-building)
 - [Get consumption profile of all buildings](https://github.com/EntropyEcosystem/Entropy/wiki/Get-consumption-profile-of-all-buildings)
-- [Get latest measurement from main streams of an area building](https://github.com/ubitech/entropy/wiki/Method-14-Get-latest-measurement-from-main-streams-of-an-area-building)
+- [Get latest measurement from main streams of an area building](https://github.com/EntropyEcosystem/Entropy/wiki/Get-latest-measurement-from-main-streams-of-an-area-building)
 ### Subscription to PUB/SUB
 - [Connection to ENTROPY Broker to get recommendations](https://github.com/ubitech/entropy/wiki/Connection-to-ENTROPY-broker-to-get-Recommendations)
 - [Connection to ENTROPY Broker to get recommendations feedback](https://github.com/ubitech/entropy/wiki/Connection-to-ENTROPY-broker-to-get-Recommendations-feedback)
