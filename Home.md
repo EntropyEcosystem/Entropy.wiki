@@ -1,7 +1,5 @@
 ![](https://github.com/EntropyEcosystem/Entropy/blob/master/images/entropyarchitecture.jpg)
 
-[[https://cloud.githubusercontent.com/assets/120486/16612660/bcc877e4-4370-11e6-8404-680ad764b9f5.png]]
-
 The ENTROPY architecture consists of four Layers.   
 Following a bottom up approach, the basis of the architecture is the Communication Layer that is responsible for collecting the data coming from sensors, mobiles and social media. The Data Aggregation Component, including IoT nodes data aggregation and crowdsensing data aggregation is included in the Communication Layer, as depicted with yellow colour at Figure 1. The Data Aggregation Component facilitates the registration of the Sensor Devices and collects the measurements that come from the registered devices (IoT nodes). Furthermore, it is responsible for communicating with ENTROPY serious games and personalized applications as well as social media API’s in order to collect end users’ information as well as data that come from users mobile specific applications.  
 
