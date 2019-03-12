@@ -46,9 +46,6 @@ In case the Action is validatable == true then the Action should be accompanied 
 **operation && targetValue**: what value to expect from the sensorDataStream  
 **duration**: duration in minutes until this action waits to be validated   
 
-  
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/RecommendationRestController.java
 
 **Response**: 
 
