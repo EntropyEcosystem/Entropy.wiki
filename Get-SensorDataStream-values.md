@@ -24,9 +24,6 @@
 **dateFrom**: date from in "dd/MM/yyyy" format (Optional - if empty please omit the parameter)  
 **dateTo**: date to in "dd/MM/yyyy" format (Optional - if empty please omit the parameter)  
 
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/ObservationValueRestController.java
-
 **Response**: 
 
 ```
