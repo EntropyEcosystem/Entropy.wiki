@@ -1,4 +1,4 @@
-![](https://github.com/EntropyEcosystem/Entropy/blob/master/images/entropyarchitecture.png)
+![](https://github.com/EntropyEcosystem/Entropy/blob/master/images/entropyarchitecture.jpg)
 
 [[https://cloud.githubusercontent.com/assets/120486/16612660/bcc877e4-4370-11e6-8404-680ad764b9f5.png]]
 
