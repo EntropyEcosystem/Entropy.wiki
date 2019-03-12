@@ -36,9 +36,6 @@
 		"question": "Why is it unwise to block your radiators by placing furniture very close to them?"
 	}
 ``` 
-  
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/RecommendationRestController.java
 
 **Response**: 
 
