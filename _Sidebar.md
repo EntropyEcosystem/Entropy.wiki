@@ -23,4 +23,4 @@
 
 ### FIWARE
 - [Installing FIWARE components (Orion, COMET)](https://github.com/EntropyEcosystem/Entropy/wiki/Installing-FIWARE-components-(Orion,-COMET))
-- [Access FIWARE components (Orion, COMET)](https://github.com/ubitech/entropy/wiki/OCB-COMET-Code-Snippets)
+- [Access FIWARE components (Orion, COMET)](https://github.com/EntropyEcosystem/Entropy/wiki/OCB-COMET-Code-Snippets)
