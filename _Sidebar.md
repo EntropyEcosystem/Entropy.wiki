@@ -3,7 +3,7 @@
 - [Get SensorDataStream values](https://github.com/EntropyEcosystem/Entropy/wiki/Get-SensorDataStream-values)
 - [Execute a query](https://github.com/EntropyEcosystem/Entropy/wiki/Execute-a-Query)
 - [Retrieve Historic Recommendations](https://github.com/EntropyEcosystem/Entropy/wiki/Retrieve-Historic-Recommendations)
-- [Get end user actions](https://github.com/ubitech/entropy/wiki/Get-End-User-Actions)
+- [Get end user actions](https://github.com/EntropyEcosystem/Entropy/wiki/Get-End-User-Actions)
 - [Initialize and Update User Profile per App](https://github.com/ubitech/entropy/wiki/Initialize-and-Update-User-Profile-per-Application)
 - [Get Top users per App](https://github.com/ubitech/entropy/wiki/Method-9---Get-TOP-x-of-users-per-personalized-app-or-serious-game)
 - [Get user profile per App](https://github.com/ubitech/entropy/wiki/Method-10:---Get-user-profile-per-app)
