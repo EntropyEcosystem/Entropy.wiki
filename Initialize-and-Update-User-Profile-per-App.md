@@ -29,9 +29,6 @@
 **buildingSpace**: The Last building space the player is in.    
 **custom_attributes**: Custom attributes in JSONObject format, freely used by the client applications  
 
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/AppProfileRestController.java
-
 **Response**: 
 ```
 {
