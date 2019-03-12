@@ -11,7 +11,7 @@
 - [Return Feedback from Recommendation](https://github.com/EntropyEcosystem/Entropy/wiki/Return-Feedback-from-Recommendation)
 - [Send a new Action](https://github.com/EntropyEcosystem/Entropy/wiki/Send-a-new-Action)
 - [Get Registered Areas](https://github.com/EntropyEcosystem/Entropy/wiki/Get-Registered-Areas)
-- [Get building sub-areas](https://github.com/ubitech/entropy/wiki/Get-Building-SubAreas)
+- [Get building sub-areas](https://github.com/EntropyEcosystem/Entropy/wiki/Get-building-sub-areas)
 - [Get SensorDataStreams per building for a list of  attributes](https://github.com/ubitech/entropy/wiki/Get-SensorDataStreams-per-building-for-a-list-of-attributes)
 - [Get consumption profile of a building](https://github.com/ubitech/entropy/wiki/Method-12---Get-consumption-profile-data-of-a-building)
 - [Get consumption profile of all buildings](https://github.com/ubitech/entropy/wiki/Method-13---Get-consumption-profile-data-of-all-the-registered-buildings)
