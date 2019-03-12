@@ -14,9 +14,6 @@
   
 **building_name**: The name of the area/building
 
-Exposed Call 
-https://github.com/ubitech/entropy/blob/master/rest-api/src/main/java/eu/entropy/rest/repository/BuildingSpaceRestController.java
-
 **Response**: 
 
 ```
